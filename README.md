@@ -53,6 +53,8 @@ if missing.
 | `eza/`            | `~/.config/eza`           | Theme only                                  |
 | `superfile/`      | `~/.config/superfile`     |                                             |
 | `wezterm/`        | `~/.config/wezterm`       | See WSL note below                          |
+| `claude/delegation.md` | `~/.claude/delegation.md` | Add `@delegation.md` to `~/.claude/CLAUDE.md` |
+| `claude/agents/*.md`   | `~/.claude/agents/`       | Linked file by file                       |
 | `wsl/wsl.conf`    | `/etc/wsl.conf`           | Reference copy — copy manually (sudo)       |
 | `wsl/.wslconfig`  | `%UserProfile%\.wslconfig`| Reference copy — copy manually (Windows)    |
 

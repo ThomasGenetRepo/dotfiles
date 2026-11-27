@@ -38,6 +38,12 @@ link tmux/tmux.conf "$HOME/.tmux.conf"
 link nvim "$HOME/.config/nvim"
 link eza "$HOME/.config/eza"
 link superfile "$HOME/.config/superfile"
+# Linked file by file: ~/.claude/agents may also hold machine-local agents.
+# CLAUDE.md must import delegation.md with an "@delegation.md" line.
+link claude/delegation.md "$HOME/.claude/delegation.md"
+link claude/agents/implementer.md "$HOME/.claude/agents/implementer.md"
+link claude/agents/chores.md "$HOME/.claude/agents/chores.md"
+link claude/agents/Explore.md "$HOME/.claude/agents/Explore.md"
 # On WSL this link is inert (WezTerm reads the Windows-side copy); on
 # Linux/macOS it's the live config. See README.
 case "$(uname -s)" in
