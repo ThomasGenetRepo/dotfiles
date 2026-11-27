@@ -55,6 +55,7 @@ if missing.
 | `wezterm/`        | `~/.config/wezterm`       | See WSL note below                          |
 | `claude/delegation.md` | `~/.claude/delegation.md` | Add `@delegation.md` to `~/.claude/CLAUDE.md` |
 | `claude/agents/*.md`   | `~/.claude/agents/`       | Linked file by file                       |
+| `claude/skills/root-cause/` | `~/.claude/skills/root-cause` | Debugging skill                   |
 | `wsl/wsl.conf`    | `/etc/wsl.conf`           | Reference copy — copy manually (sudo)       |
 | `wsl/.wslconfig`  | `%UserProfile%\.wslconfig`| Reference copy — copy manually (Windows)    |
 
